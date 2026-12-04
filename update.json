@@ -1,6 +1,38 @@
 {
   "homepage": "https://www.curseforge.com/minecraft/mc-mods/chest-locator",
   "promos": {
+    "26.3-latest": "2.0.0",
+    "26.3-recommended": "2.0.0",
+    "26.2-latest": "2.0.0",
+    "26.2-recommended": "2.0.0",
+    "26.1.2-latest": "2.0.0",
+    "26.1.2-recommended": "2.0.0",
+    "26.1.1-latest": "2.0.0",
+    "26.1.1-recommended": "2.0.0",
+    "26.1-latest": "2.0.0",
+    "26.1-recommended": "2.0.0",
+    "1.21.11-latest": "2.0.0",
+    "1.21.11-recommended": "2.0.0",
+    "1.21.10-latest": "2.0.0",
+    "1.21.10-recommended": "2.0.0",
+    "1.21.8-latest": "2.0.0",
+    "1.21.8-recommended": "2.0.0",
+    "1.21.7-latest": "2.0.0",
+    "1.21.7-recommended": "2.0.0",
+    "1.21.6-latest": "2.0.0",
+    "1.21.6-recommended": "2.0.0",
+    "1.21.5-latest": "2.0.0",
+    "1.21.5-recommended": "2.0.0",
+    "1.21.4-latest": "2.0.0",
+    "1.21.4-recommended": "2.0.0",
+    "1.21.3-latest": "2.0.0",
+    "1.21.3-recommended": "2.0.0",
+    "1.21.2-latest": "2.0.0",
+    "1.21.2-recommended": "2.0.0",
+    "1.21.1-latest": "2.0.0",
+    "1.21.1-recommended": "2.0.0",
+    "1.21-latest": "2.0.0",
+    "1.21-recommended": "2.0.0",
     "1.16.5-latest": "1.0.6",
     "1.16.5-recommended": "1.0.6",
     "1.16.4-latest": "1.0.6",
@@ -23,6 +55,54 @@
     "1.10.2-recommended": "1.0.6",
     "1.9.4-latest": "1.0.6",
     "1.9.4-recommended": "1.0.6"
+  },
+  "26.3": {
+    "2.0.0": "Full rewrite"
+  },
+  "26.2": {
+    "2.0.0": "Full rewrite"
+  },
+  "26.1.2": {
+    "2.0.0": "Full rewrite"
+  },
+  "26.1.1": {
+    "2.0.0": "Full rewrite"
+  },
+  "26.1": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.11": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.10": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.8": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.7": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.6": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.5": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.4": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.3": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.2": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21.1": {
+    "2.0.0": "Full rewrite"
+  },
+  "1.21": {
+    "2.0.0": "Full rewrite"
   },
   "1.16.5": {
     "1.0.6": "bug fix",
